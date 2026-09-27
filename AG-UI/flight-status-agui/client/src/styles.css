@@ -1,0 +1,8 @@
+@import "@copilotkit/angular/styles.css";
+
+html, body {
+  margin: 0;
+  height: 100%;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #eef2f7;
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Color Picker</title>
+</head>
+<body>
+  <main class="main">
+    <p id="prompt" class="prompt" hidden></p>
+
+    <div class="picker">
+      <div id="sv" class="sv" tabindex="0" role="slider" aria-label="Saturation and brightness">
+        <div id="sv-thumb" class="thumb"></div>
+      </div>
+      <input id="hue" class="hue" type="range" min="0" max="360" step="1" aria-label="Hue">
+    </div>
+
+    <div class="summary">
+      <div id="swatch" class="swatch" aria-hidden="true"></div>
+      <div class="fields">
+        <label class="field">
+          <span>HEX</span>
+          <input id="hex" type="text" spellcheck="false" autocomplete="off" maxlength="7">
+        </label>
+        <button id="copy-rgb" class="value" type="button" title="Copy"><span>RGB</span><code id="rgb"></code></button>
+        <button id="copy-hsl" class="value" type="button" title="Copy"><span>HSL</span><code id="hsl"></code></button>
+      </div>
+    </div>
+
+    <div id="presets" class="presets" aria-label="Presets"></div>
+
+    <div class="actions">
+      <button id="eyedropper" class="secondary" type="button" hidden>Eyedropper</button>
+      <span id="status" class="status" aria-live="polite"></span>
+      <button id="confirm" class="primary" type="button">Use this color</button>
+    </div>
+  </main>
+  <script type="module" src="/src/mcp-app.ts"></script>
+</body>
+</html>
